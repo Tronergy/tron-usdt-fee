@@ -19,7 +19,7 @@ Safe fee_limit  30000000 sun
 Advice          Renting costs less than burning, if you send within the hour.
 ```
 
-[Run it in your browser with StackBlitz](https://stackblitz.com/github/Tronergy/tron-usdt-fee), or open `https://replit.com/github.com/Tronergy/tron-usdt-fee` to import it into Replit.
+[Run it in your browser with StackBlitz](https://stackblitz.com/github/Tronergy/tron-usdt-fee). It needs no account.
 
 ## Use it from your language
 
