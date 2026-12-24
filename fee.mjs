@@ -94,7 +94,7 @@ export async function usdtFee({ to, from, amount = '1', node = DEFAULT_NODE, pri
     energyMissing,
     burnSun,
     bandwidthSun: bandwidth >= TRANSFER_BANDWIDTH ? 0 : TRANSFER_BANDWIDTH * chain.getTransactionFee,
-    feeLimitSun: Math.ceil((energyNeeded * chain.getEnergyFee * 11) / 10),
+    feeLimitSun: Math.max(30_000_000, Math.ceil((energyNeeded * chain.getEnergyFee * 11) / 10)),
     rentSun,
     rentBilledEnergy: rentSun === null ? null : rental.billedEnergy,
     rentQuotedAt: rentSun === null ? null : rental.quotedAt,

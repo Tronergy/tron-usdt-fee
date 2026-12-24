@@ -15,7 +15,7 @@ export interface UsdtFee {
   burnSun: number
   /** TRX burned for bandwidth, in sun. 0 when the sender has enough. */
   bandwidthSun: number
-  /** A `fee_limit` that covers all energy of this transfer plus 10%. */
+  /** A safe `fee_limit`: 30 TRX, or all energy of this transfer plus 10% if that is more. */
   feeLimitSun: number
   /** Price of renting the missing energy from Tronergy for one hour, in sun. */
   rentSun: number | null

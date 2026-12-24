@@ -147,7 +147,7 @@ def usdt_fee(to, sender=None, amount="1", node=DEFAULT_NODE, price_api=DEFAULT_P
         "energyMissing": missing,
         "burnSun": burn_sun,
         "bandwidthSun": 0 if bandwidth >= TRANSFER_BANDWIDTH else TRANSFER_BANDWIDTH * chain["getTransactionFee"],
-        "feeLimitSun": -(-needed * chain["getEnergyFee"] * 11 // 10),
+        "feeLimitSun": max(30_000_000, -(-needed * chain["getEnergyFee"] * 11 // 10)),
         "rentSun": rent_sun,
         "rentBilledEnergy": None if rent_sun is None else rental["billedEnergy"],
         "rentQuotedAt": None if rent_sun is None else rental["quotedAt"],

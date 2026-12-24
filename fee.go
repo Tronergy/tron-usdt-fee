@@ -65,7 +65,7 @@ type Fee struct {
 	EnergyMissing      int64   `json:"energyMissing"`
 	BurnSun            int64   `json:"burnSun"`
 	BandwidthSun       int64   `json:"bandwidthSun"`
-	FeeLimitSun        int64   `json:"feeLimitSun"` // covers all energy plus 10%
+	FeeLimitSun        int64   `json:"feeLimitSun"` // 30 TRX, or all energy plus 10% if that is more
 	RentSun            *int64  `json:"rentSun"`     // nil when there is no price
 	RentBilledEnergy   *int64  `json:"rentBilledEnergy"`
 	RentQuotedAt       *string `json:"rentQuotedAt"`
@@ -170,7 +170,7 @@ func Estimate(ctx context.Context, options Options) (*Fee, error) {
 		EnergyNeeded:       transfer.EnergyUsed,
 		EnergyMissing:      transfer.EnergyUsed,
 		BandwidthSun:       transferBandwidth * bandwidthFee,
-		FeeLimitSun:        (transfer.EnergyUsed*energyFee*11 + 9) / 10,
+		FeeLimitSun:        max(30_000_000, (transfer.EnergyUsed*energyFee*11+9)/10),
 	}
 	if options.From != "" {
 		available := max(0, resources.EnergyLimit-resources.EnergyUsed)

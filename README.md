@@ -15,7 +15,7 @@ Energy missing  130,285 (add --from to subtract the sender's own energy)
 Burn TRX        13.0285 TRX
 Rent energy     4.0679 TRX for 131,000 energy, quoted 2026-12-24T15:37:37.365Z
 Bandwidth       0.345 TRX, or 0 if the sender has 345 bandwidth
-Safe fee_limit  14331350 sun
+Safe fee_limit  30000000 sun
 Advice          Renting costs less than burning, if you send within the hour.
 ```
 
@@ -62,7 +62,7 @@ fee, err := tronusdtfee.Estimate(ctx, tronusdtfee.Options{To: recipient, From: s
 
 1. **Reading `energy_used` from a failed simulation.** When the sender holds too little USDT, `triggerconstantcontract` still answers `"result": {"result": true}` with `energy_used: 8624`. The failure is only in `"message": "REVERT opcode executed"` and `"ret": "FAILED"`. Code that checks only `result.result` sets a fee limit far too low and the real transfer ends with `OUT_OF_ENERGY`. This tool reports an error.
 2. **Asking whether the address is new.** What counts is whether the recipient holds USDT now. An address that sent all its USDT away costs 130,285 again.
-3. **Setting `fee_limit` from the energy you are missing.** The limit covers all energy of the call, also staked and rented energy. `feeLimitSun` covers all of it plus 10%.
+3. **Setting `fee_limit` from the energy you are missing.** The limit covers all energy of the call, also staked and rented energy. `feeLimitSun` is 30 TRX, or all energy plus 10% if that is more. A tighter limit fails when the recipient sends all its USDT away before your transfer lands, because the transfer then needs 130,285 energy. The limit is a ceiling, not the price.
 4. **Sending parallel requests to TronGrid without a key.** On 24 December 2026 a handful of quick calls was answered with "request credit rate exceeded" and a 5 second block. The default here is a public node by PublicNode. Use your own with `--node`.
 
 ## How we checked the numbers

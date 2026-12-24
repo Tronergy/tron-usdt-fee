@@ -61,7 +61,7 @@
       "energyMissing": 130285,
       "burnSun": 13028500,
       "bandwidthSun": 345000,
-      "feeLimitSun": 14331350,
+      "feeLimitSun": 30000000,
       "rentSun": 4067900,
       "rentBilledEnergy": 130285,
       "rentQuotedAt": "2026-12-24T15:36:12.345Z",
@@ -130,7 +130,7 @@
       "energyMissing": 0,
       "burnSun": 0,
       "bandwidthSun": 0,
-      "feeLimitSun": 7071350,
+      "feeLimitSun": 30000000,
       "rentSun": null,
       "rentBilledEnergy": null,
       "rentQuotedAt": null,
@@ -205,7 +205,7 @@
       "energyMissing": 4285,
       "burnSun": 428500,
       "bandwidthSun": 345000,
-      "feeLimitSun": 7071350,
+      "feeLimitSun": 30000000,
       "rentSun": 1008800,
       "rentBilledEnergy": 32000,
       "rentQuotedAt": "2026-12-24T15:36:12.345Z",
@@ -268,7 +268,7 @@
       "energyMissing": 64285,
       "burnSun": 6428500,
       "bandwidthSun": 345000,
-      "feeLimitSun": 7071350,
+      "feeLimitSun": 30000000,
       "rentSun": null,
       "rentBilledEnergy": null,
       "rentQuotedAt": null,
@@ -370,5 +370,74 @@
     "to": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
     "amount": "1.0000001",
     "error": "not a USDT amount"
+  },
+  {
+    "name": "a higher energy price raises the fee limit above 30 TRX",
+    "to": "TEwq5r7nU7eDzeTLPUkPsgdPEhv5fGdW44",
+    "amount": "1",
+    "transfer": {
+      "result": {
+        "result": true
+      },
+      "energy_used": 130285,
+      "constant_result": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "transaction": {
+        "ret": [
+          {}
+        ]
+      }
+    },
+    "balance": {
+      "result": {
+        "result": true
+      },
+      "energy_used": 4062,
+      "constant_result": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    "chain": {
+      "chainParameter": [
+        {
+          "key": "getTransactionFee",
+          "value": 1000
+        },
+        {
+          "key": "getEnergyFee",
+          "value": 300
+        },
+        {
+          "key": "getAllowMultiSign"
+        }
+      ]
+    },
+    "price": {
+      "ok": true,
+      "currency": "TRX",
+      "energy": 130285,
+      "billedEnergy": 130285,
+      "priceSun": "4067900",
+      "quotedAt": "2026-12-24T15:36:12.345Z"
+    },
+    "transferParameter": "0000000000000000000000003695eacdc2dd05036c8a45710c64a24f0dda332a00000000000000000000000000000000000000000000000000000000000f4240",
+    "priceQuery": "energy=130285",
+    "expected": {
+      "recipient": "TEwq5r7nU7eDzeTLPUkPsgdPEhv5fGdW44",
+      "sender": null,
+      "amount": "1",
+      "recipientHoldsUsdt": false,
+      "energyNeeded": 130285,
+      "energyAvailable": null,
+      "energyMissing": 130285,
+      "burnSun": 39085500,
+      "bandwidthSun": 345000,
+      "feeLimitSun": 42994050,
+      "rentSun": 4067900,
+      "rentBilledEnergy": 130285,
+      "rentQuotedAt": "2026-12-24T15:36:12.345Z",
+      "advice": "RENT"
+    }
   }
 ]
