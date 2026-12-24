@@ -1,0 +1,19 @@
+{
+  "name": "tron-usdt-fee",
+  "version": "0.1.0",
+  "description": "What will this USDT transfer cost on TRON? Simulates the exact TRC-20 transfer, subtracts the sender's energy and compares burning TRX with renting energy. No API key.",
+  "keywords": ["tron", "usdt", "trc20", "fee", "usdt-fee", "tron-fee", "tron-energy", "energy", "fee-limit", "out-of-energy", "bandwidth", "estimate", "calculator", "cli"],
+  "license": "MIT",
+  "author": "Tronergy (https://docs.tronergy.io)",
+  "homepage": "https://github.com/Tronergy/tron-usdt-fee#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/Tronergy/tron-usdt-fee.git" },
+  "bugs": "https://github.com/Tronergy/tron-usdt-fee/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": { ".": { "types": "./fee.d.mts", "default": "./fee.mjs" }, "./package.json": "./package.json" },
+  "types": "./fee.d.mts",
+  "bin": { "tron-usdt-fee": "cli.mjs" },
+  "files": ["fee.mjs", "fee.d.mts", "print.mjs", "cli.mjs"],
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node demo.mjs", "test": "node --test test/node.test.mjs" }
+}

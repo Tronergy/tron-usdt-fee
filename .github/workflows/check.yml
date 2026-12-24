@@ -1,0 +1,27 @@
+name: check
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '17 6 * * 1'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-go@v5
+        with: { go-version: stable, cache: false }
+      - run: pip install . && go vet ./... && go build -o dist/go-fee ./cmd/tron-usdt-fee
+      - run: node --test test/node.test.mjs
+      - run: node --test test/other.test.mjs
+        env: { COMMAND: tron-usdt-fee --json }
+      - run: node --test test/other.test.mjs
+        env: { COMMAND: dist/go-fee }
+      - name: Live check
+        run: npm start && dist/go-fee TEwq5r7nU7eDzeTLPUkPsgdPEhv5fGdW44

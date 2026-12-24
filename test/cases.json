@@ -1,0 +1,374 @@
+[
+  {
+    "name": "new recipient, unknown sender",
+    "to": "TEwq5r7nU7eDzeTLPUkPsgdPEhv5fGdW44",
+    "amount": "1",
+    "transfer": {
+      "result": {
+        "result": true
+      },
+      "energy_used": 130285,
+      "constant_result": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "transaction": {
+        "ret": [
+          {}
+        ]
+      }
+    },
+    "balance": {
+      "result": {
+        "result": true
+      },
+      "energy_used": 4062,
+      "constant_result": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    "chain": {
+      "chainParameter": [
+        {
+          "key": "getTransactionFee",
+          "value": 1000
+        },
+        {
+          "key": "getEnergyFee",
+          "value": 100
+        },
+        {
+          "key": "getAllowMultiSign"
+        }
+      ]
+    },
+    "price": {
+      "ok": true,
+      "currency": "TRX",
+      "energy": 130285,
+      "billedEnergy": 130285,
+      "priceSun": "4067900",
+      "quotedAt": "2026-12-24T15:36:12.345Z"
+    },
+    "transferParameter": "0000000000000000000000003695eacdc2dd05036c8a45710c64a24f0dda332a00000000000000000000000000000000000000000000000000000000000f4240",
+    "priceQuery": "energy=130285",
+    "expected": {
+      "recipient": "TEwq5r7nU7eDzeTLPUkPsgdPEhv5fGdW44",
+      "sender": null,
+      "amount": "1",
+      "recipientHoldsUsdt": false,
+      "energyNeeded": 130285,
+      "energyAvailable": null,
+      "energyMissing": 130285,
+      "burnSun": 13028500,
+      "bandwidthSun": 345000,
+      "feeLimitSun": 14331350,
+      "rentSun": 4067900,
+      "rentBilledEnergy": 130285,
+      "rentQuotedAt": "2026-12-24T15:36:12.345Z",
+      "advice": "RENT"
+    }
+  },
+  {
+    "name": "sender has enough energy and free bandwidth",
+    "to": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+    "from": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+    "amount": "12.5",
+    "transfer": {
+      "result": {
+        "result": true
+      },
+      "energy_used": 64285,
+      "constant_result": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "transaction": {
+        "ret": [
+          {}
+        ]
+      }
+    },
+    "balance": {
+      "result": {
+        "result": true
+      },
+      "energy_used": 4062,
+      "constant_result": [
+        "00000000000000000000000000000000000000000000000000000000000000ff"
+      ]
+    },
+    "chain": {
+      "chainParameter": [
+        {
+          "key": "getTransactionFee",
+          "value": 1000
+        },
+        {
+          "key": "getEnergyFee",
+          "value": 100
+        },
+        {
+          "key": "getAllowMultiSign"
+        }
+      ]
+    },
+    "resources": {
+      "EnergyLimit": 70000,
+      "EnergyUsed": 5715,
+      "freeNetLimit": 600,
+      "freeNetUsed": 255
+    },
+    "price": null,
+    "transferParameter": "00000000000000000000000089cbcb2372e1c2fbc00f24895a406a0c722c89f30000000000000000000000000000000000000000000000000000000000bebc20",
+    "priceQuery": null,
+    "expected": {
+      "recipient": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+      "sender": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+      "amount": "12.5",
+      "recipientHoldsUsdt": true,
+      "energyNeeded": 64285,
+      "energyAvailable": 64285,
+      "energyMissing": 0,
+      "burnSun": 0,
+      "bandwidthSun": 0,
+      "feeLimitSun": 7071350,
+      "rentSun": null,
+      "rentBilledEnergy": null,
+      "rentQuotedAt": null,
+      "advice": "ENOUGH_ENERGY"
+    }
+  },
+  {
+    "name": "small gap, burning costs less than the smallest rental",
+    "to": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+    "from": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+    "amount": "1",
+    "transfer": {
+      "result": {
+        "result": true
+      },
+      "energy_used": 64285,
+      "constant_result": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "transaction": {
+        "ret": [
+          {}
+        ]
+      }
+    },
+    "balance": {
+      "result": {
+        "result": true
+      },
+      "energy_used": 4062,
+      "constant_result": [
+        "0000000000000000000000000000000000000000000000000000000000000001"
+      ]
+    },
+    "chain": {
+      "chainParameter": [
+        {
+          "key": "getTransactionFee",
+          "value": 1000
+        },
+        {
+          "key": "getEnergyFee",
+          "value": 100
+        },
+        {
+          "key": "getAllowMultiSign"
+        }
+      ]
+    },
+    "resources": {
+      "EnergyLimit": 60000,
+      "freeNetLimit": 600,
+      "freeNetUsed": 256,
+      "NetLimit": 344
+    },
+    "price": {
+      "ok": true,
+      "currency": "TRX",
+      "energy": 32000,
+      "billedEnergy": 32000,
+      "priceSun": "1008800",
+      "quotedAt": "2026-12-24T15:36:12.345Z"
+    },
+    "priceQuery": "energy=32000",
+    "expected": {
+      "recipient": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+      "sender": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+      "amount": "1",
+      "recipientHoldsUsdt": true,
+      "energyNeeded": 64285,
+      "energyAvailable": 60000,
+      "energyMissing": 4285,
+      "burnSun": 428500,
+      "bandwidthSun": 345000,
+      "feeLimitSun": 7071350,
+      "rentSun": 1008800,
+      "rentBilledEnergy": 32000,
+      "rentQuotedAt": "2026-12-24T15:36:12.345Z",
+      "advice": "BURN"
+    }
+  },
+  {
+    "name": "no rental price",
+    "to": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+    "from": "TEwq5r7nU7eDzeTLPUkPsgdPEhv5fGdW44",
+    "amount": "1",
+    "transfer": {
+      "result": {
+        "result": true
+      },
+      "energy_used": 64285,
+      "constant_result": [
+        "0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "transaction": {
+        "ret": [
+          {}
+        ]
+      }
+    },
+    "balance": {
+      "result": {
+        "result": true
+      },
+      "energy_used": 4062,
+      "constant_result": [
+        "0000000000000000000000000000000000000000000000000000000000000001"
+      ]
+    },
+    "chain": {
+      "chainParameter": [
+        {
+          "key": "getTransactionFee",
+          "value": 1000
+        },
+        {
+          "key": "getEnergyFee",
+          "value": 100
+        },
+        {
+          "key": "getAllowMultiSign"
+        }
+      ]
+    },
+    "resources": {},
+    "price": null,
+    "priceQuery": "energy=64285",
+    "expected": {
+      "recipient": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+      "sender": "TEwq5r7nU7eDzeTLPUkPsgdPEhv5fGdW44",
+      "amount": "1",
+      "recipientHoldsUsdt": true,
+      "energyNeeded": 64285,
+      "energyAvailable": 0,
+      "energyMissing": 64285,
+      "burnSun": 6428500,
+      "bandwidthSun": 345000,
+      "feeLimitSun": 7071350,
+      "rentSun": null,
+      "rentBilledEnergy": null,
+      "rentQuotedAt": null,
+      "advice": "NO_PRICE"
+    }
+  },
+  {
+    "name": "a failed simulation is an error, although result.result is true",
+    "to": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+    "from": "TEwq5r7nU7eDzeTLPUkPsgdPEhv5fGdW44",
+    "amount": "1",
+    "transfer": {
+      "result": {
+        "result": true,
+        "message": "REVERT opcode executed"
+      },
+      "energy_used": 8624,
+      "constant_result": [
+        ""
+      ],
+      "transaction": {
+        "ret": [
+          {
+            "ret": "FAILED"
+          }
+        ]
+      }
+    },
+    "balance": {
+      "result": {
+        "result": true
+      },
+      "energy_used": 4062,
+      "constant_result": [
+        "0000000000000000000000000000000000000000000000000000000000000001"
+      ]
+    },
+    "chain": {
+      "chainParameter": [
+        {
+          "key": "getTransactionFee",
+          "value": 1000
+        },
+        {
+          "key": "getEnergyFee",
+          "value": 100
+        },
+        {
+          "key": "getAllowMultiSign"
+        }
+      ]
+    },
+    "resources": {},
+    "price": null,
+    "error": "the transfer would fail: REVERT opcode executed"
+  },
+  {
+    "name": "node error with status 200",
+    "to": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+    "amount": "1",
+    "transfer": {
+      "Error": "request credit rate exceeded"
+    },
+    "balance": {
+      "result": {
+        "result": true
+      },
+      "energy_used": 4062,
+      "constant_result": [
+        "0000000000000000000000000000000000000000000000000000000000000001"
+      ]
+    },
+    "chain": {
+      "chainParameter": [
+        {
+          "key": "getTransactionFee",
+          "value": 1000
+        },
+        {
+          "key": "getEnergyFee",
+          "value": 100
+        },
+        {
+          "key": "getAllowMultiSign"
+        }
+      ]
+    },
+    "price": null,
+    "error": "request credit rate exceeded"
+  },
+  {
+    "name": "mistyped address",
+    "to": "TEwq5r7nU7eDzeTLPUkPsgdPEhv5fGdW45",
+    "amount": "1",
+    "error": "not a TRON address"
+  },
+  {
+    "name": "too many decimals",
+    "to": "TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G",
+    "amount": "1.0000001",
+    "error": "not a USDT amount"
+  }
+]
