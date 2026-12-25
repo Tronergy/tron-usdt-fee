@@ -5,7 +5,7 @@ A USDT (TRC-20) transfer needs **64,285 energy** if the recipient holds USDT and
 This tool checks which one applies to your recipient. It simulates the exact transfer on a TRON node, subtracts the energy the sender already has, and tells you whether to burn TRX, rent energy or do nothing. No API key, no wallet, no signing.
 
 ```sh
-npx github:Tronergy/tron-usdt-fee TEwq5r7nU7eDzeTLPUkPsgdPEhv5fGdW44
+npx tron-usdt-fee TEwq5r7nU7eDzeTLPUkPsgdPEhv5fGdW44
 ```
 
 ```text
@@ -25,7 +25,7 @@ Advice          Renting costs less than burning, if you send within the hour.
 
 | Language | Run it now | In your code |
 | --- | --- | --- |
-| Node.js 20+ | `npx github:Tronergy/tron-usdt-fee RECIPIENT` | `npm install github:Tronergy/tron-usdt-fee` |
+| Node.js 20+ | `npx tron-usdt-fee RECIPIENT` | `npm install tron-usdt-fee` |
 | Python 3.9+ | `uvx --from git+https://github.com/Tronergy/tron-usdt-fee tron-usdt-fee RECIPIENT` | `pip install git+https://github.com/Tronergy/tron-usdt-fee` |
 | Go 1.22+ | `go run github.com/Tronergy/tron-usdt-fee/cmd/tron-usdt-fee@latest RECIPIENT` | `go get github.com/Tronergy/tron-usdt-fee` |
 
@@ -70,6 +70,13 @@ fee, err := tronusdtfee.Estimate(ctx, tronusdtfee.Options{To: recipient, From: s
 On 24 December 2026 at 15:39 UTC we read 60 TRON blocks, every 20th from 89149395 to 89150575. They contain 5,647 successful direct USDT transfers. 4,292 used exactly 64,285 energy and 1,355 used exactly 130,285. No other value appeared. These numbers can change when the network changes the energy factor of the USDT contract, so the tool simulates each time and has no fixed numbers in its code.
 
 `test/cases.json` holds the test cases. The Node.js, Python and Go versions must give the same answer to each one.
+
+## Related tools
+
+- [tron-tx-verdict](https://github.com/Tronergy/tron-tx-verdict): is a sent transaction final, and is it safe to pay again
+- [tron-error-explainer](https://github.com/Tronergy/tron-error-explainer): what a TRON error means and what to do next
+- [tron-mock-node](https://github.com/Tronergy/tron-mock-node): a mock TRON node for tests of timeouts, lost and failed payments
+- [tron-permissions](https://github.com/Tronergy/tron-permissions): read, build and check multisig permissions
 
 ## Limits
 
