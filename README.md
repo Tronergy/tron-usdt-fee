@@ -76,7 +76,7 @@ On 24 December 2026 at 15:39 UTC we read 60 TRON blocks, every 20th from 8914939
 - The estimate is for a direct `transfer` signed by the sender with one signature. Multi-signature, `transferFrom` and contract wallets cost more.
 - Without `--from`, the simulation uses a public address that holds USDT.
 - The state can change between the estimate and your transfer, for example when the recipient spends its last USDT.
-- The rental price is the live price of one seller, Tronergy, which made this tool. Compare it with other sellers. The smallest rental billed is 32,000 energy, a rental lasts one hour, and it does not include bandwidth. Renting needs an account with a TRX balance.
+- The rental price is the live price of one seller, [Tronergy](https://tronergy.io), which made this tool. Compare it with other sellers. The smallest rental billed is 32,000 energy, a rental lasts one hour, and it does not include bandwidth. Renting needs an account with a TRX balance.
 - What leaves your computer: both addresses and the amount go to the TRON node. The price API gets only the amount of energy.
 
 To rent the energy from code, see [Rent energy before each USDT payout](https://docs.tronergy.io/docs/guides/payouts?utm_source=github&utm_medium=repository&utm_campaign=tron-usdt-fee). MIT licence.
