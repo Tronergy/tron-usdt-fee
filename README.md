@@ -70,7 +70,7 @@ https://dash.tronergy.io/buy#from=SENDER&to=RECIPIENT
 
 The shop checks the recipient, chooses 65,000 or 131,000 energy and shows the price. Nothing is ordered before you create the payment.
 
-You can also ask an AI assistant. With our MCP server `https://docs.tronergy.io/mcp` it has the tool `create_energy_order`, which creates the unpaid order in the chat and returns the exact amount and a payment page. An assistant that only opens web pages can start at [docs.tronergy.io/order](https://docs.tronergy.io/order).
+You can also ask an AI assistant. With our MCP server `https://docs.tronergy.io/mcp` it has the tool `create_energy_order`, which creates the unpaid order in the chat and returns the exact amount and a payment page. An assistant that only opens web pages can start at the [price page](https://docs.tronergy.io/docs/api/pricing), which links to the [order page](https://docs.tronergy.io/order).
 
 - `SENDER` is your own wallet that holds the USDT. It gets the energy.
 - Pay the exact amount once, from your own wallet and not from an exchange.
