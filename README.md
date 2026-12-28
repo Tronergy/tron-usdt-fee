@@ -33,6 +33,8 @@ This is a real answer from 26 December 2026. The rental price changes during the
 | Python 3.9+ | `uvx --from git+https://github.com/Tronergy/tron-usdt-fee tron-usdt-fee RECIPIENT` | `pip install git+https://github.com/Tronergy/tron-usdt-fee` |
 | Go 1.22+ | `go run github.com/Tronergy/tron-usdt-fee/cmd/tron-usdt-fee@latest RECIPIENT` | `go get github.com/Tronergy/tron-usdt-fee` |
 
+The npm package is ESM only. In a CommonJS file, `require('tron-usdt-fee')` works from Node.js 20.19 and 22.12, and `await import('tron-usdt-fee')` always works.
+
 Options for all three: `--from SENDER`, `--amount 25`, `--node URL`, `--price-api URL`. Node.js and Python print JSON with `--json`; Go always does. In Go, put the options before the recipient.
 
 ```js
