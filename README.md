@@ -1,6 +1,6 @@
 # tron-usdt-fee: what will this USDT transfer cost on TRON?
 
-English | [简体中文](https://github.com/Tronergy/tron-usdt-fee/blob/main/README.zh-CN.md)
+English | [简体中文](https://github.com/Tronergy/tron-usdt-fee/blob/main/README.zh-CN.md) | [Русский](https://github.com/Tronergy/tron-usdt-fee/blob/main/README.ru.md)
 
 In December 2026 a USDT (TRC-20) transfer needs **64,285 energy** if the recipient holds USDT and **130,285** if the recipient holds none. Sellers of energy round this up to 65,000 and 131,000. Without energy the sender burns **6.4285 or 13.0285 TRX** at the network price of 100 sun, plus 0.345 TRX when there is no free bandwidth. We last checked this in real blocks on 26 December 2026: [how we did it](#how-we-checked-the-numbers).
 
